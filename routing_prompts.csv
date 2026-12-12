@@ -1,0 +1,11 @@
+prompt_id,domain,complexity_tier,requires_tool_call,expected_sla_ms,risk_level
+P-001,Finance_Recon,Simple_Lookup,0,600,Low
+P-002,Healthcare_RCM,Multi_Step_Tool,1,1500,Medium
+P-003,Enterprise_ERP,High_Ambiguity_Exception,1,3000,High
+P-004,IT_SRE_Incident,Multi_Step_Tool,1,1200,High
+P-005,Legal_Compliance,High_Ambiguity_Exception,0,2500,High
+P-006,Finance_Recon,Multi_Step_Tool,1,1400,Medium
+P-007,Healthcare_RCM,Simple_Lookup,0,500,Low
+P-008,Enterprise_ERP,Multi_Step_Tool,1,1600,Medium
+P-009,IT_SRE_Incident,High_Ambiguity_Exception,1,2800,High
+P-010,Legal_Compliance,Simple_Lookup,0,700,Low
